@@ -1,0 +1,215 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            max-width: 1200px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .calculadora {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .historico-container {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            width: 350px;
+            min-width: 300px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .display {
+            background: #f0f0f0;
+            border: 3px solid #667eea;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            font-size: 36px;
+            font-weight: bold;
+            color: #333;
+            word-wrap: break-word;
+            word-break: break-all;
+        }
+
+        .botoes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            padding: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        .numero {
+            background: #e0e0e0;
+            color: #333;
+        }
+
+        .numero:hover {
+            background: #d0d0d0;
+        }
+
+        .operacao {
+            background: #667eea;
+            color: white;
+        }
+
+        .operacao:hover {
+            background: #5568d3;
+        }
+
+        .limpar {
+            background: #ff6b6b;
+            color: white;
+        }
+
+        .limpar:hover {
+            background: #ee5a52;
+        }
+
+        .apagar {
+            background: #ffa500;
+            color: white;
+        }
+
+        .apagar:hover {
+            background: #ff8c00;
+        }
+
+        .igual {
+            background: #51cf66;
+            color: white;
+            grid-row: span 2;
+        }
+
+        .igual:hover {
+            background: #40c057;
+        }
+
+        .zero {
+            grid-column: span 2;
+        }
+
+        .historico-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .historico-header h2 {
+            color: #667eea;
+            font-size: 20px;
+        }
+
+        .limpar-historico {
+            background: #ff6b6b;
+            color: white;
+            padding: 8px 15px;
+            font-size: 14px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .limpar-historico:hover {
+            background: #ee5a52;
+        }
+
+        .historico-lista {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .historico-item {
+            background: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .historico-item:hover {
+            background: #e9ecef;
+            border-color: #667eea;
+            transform: translateX(5px);
+        }
+
+        .historico-item-texto {
+            color: #333;
+            font-size: 14px;
+            font-family: monospace;
+            word-break: break-all;
+        }
+
+        .historico-item-dica {
+            color: #999;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .historico-vazio {
+            text-align: center;
+            color: #999;
+            padding: 40px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .historico-container {
+                width: 100%;
+            }
+        }
